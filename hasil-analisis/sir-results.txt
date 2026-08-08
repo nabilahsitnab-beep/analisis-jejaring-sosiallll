@@ -5,13 +5,13 @@ Jumlah node: 1200
 Jumlah edge: 4868
 
 Broker seed: 39
-Broker mencapai 50%: 26
+Broker mencapai 50%: 25
 Broker cakupan akhir: 1194
 
 Eigenvector seed: 39
-Eigenvector mencapai 50%: 25
-Eigenvector cakupan akhir: 1197
+Eigenvector mencapai 50%: 21
+Eigenvector cakupan akhir: 1195
 
-Random seed: 1061
-Random mencapai 50%: 22
-Random cakupan akhir: 1198
+Random seed: 715
+Random mencapai 50%: 28
+Random cakupan akhir: 1197
