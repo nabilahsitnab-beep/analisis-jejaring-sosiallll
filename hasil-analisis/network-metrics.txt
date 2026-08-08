@@ -1,0 +1,8 @@
+KARAKTERISTIK GLOBAL JARINGAN
+==============================
+Jumlah Node: 1200
+Jumlah Edge: 4868
+Density: 0.006767
+Diameter: 7
+Average Path Length: 3.621890
+Average Clustering Coefficient: 0.006445
